@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+  <title>Tab Summarizer</title>
+</head>
+<body>
+  <div id="container">
+    <header>
+      <h1>Tab Summarizer</h1>
+      <button id="settings-btn" title="Settings">⚙️</button>
+    </header>
+
+    <!-- Main View -->
+    <div id="main-view">
+      <button id="summarize-btn">Summarize Page</button>
+      
+      <div id="loading" class="hidden">
+        <div class="spinner"></div>
+        <p>Analyzing page content...</p>
+      </div>
+
+      <div id="result" class="hidden">
+        <ul id="summary-list"></ul>
+      </div>
+      
+      <div id="error-msg" class="hidden error"></div>
+    </div>
+
+    <!-- Settings View -->
+    <div id="settings-view" class="hidden">
+      <h2>Configuration</h2>
+      <p>Enter your Gemini API Key to use this extension. <a href="https://aistudio.google.com/app/apikey" target="_blank">Get a free key here</a>.</p>
+      <input type="password" id="api-key-input" placeholder="AIzaSy...">
+      <div class="actions">
+        <button id="save-key-btn" class="primary">Save Key</button>
+        <button id="close-settings-btn" class="secondary">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

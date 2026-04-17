@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Summarizer",
+  "version": "1.0",
+  "description": "Summarizes the current webpage using AI in one click.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Summarize this page"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ]
+}
